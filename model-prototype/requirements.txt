@@ -1,0 +1,9 @@
+qdrant-client
+sentence-transformers
+langchain-text-splitters
+pymupdf
+pydantic
+openai
+tiktoken
+ragas
+numpy

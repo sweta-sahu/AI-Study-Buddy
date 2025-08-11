@@ -1,0 +1,4 @@
+.venv
+model-prototype/.env
+qdrant_storage
+data
